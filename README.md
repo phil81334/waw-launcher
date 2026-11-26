@@ -72,6 +72,6 @@ Use your own folder on whichever drive holds the copy. Only choose your real ins
 | `npm run build` | Creates `release/vX.Y.Z/waw-launcher.exe`. |
 | `npm run build:web` | Builds UI files only. No EXE. |
 
-The version folder matches `package.json`. If that version is already archived, the build prints the location of your newly compiled EXE.
+The version folder matches `package.json`. Rebuilding an archived version writes the new EXE to `release/vX.Y.Z-rebuild/waw-launcher.exe`.
 
 [Credits](ATTRIBUTION.md) · [GPL-3.0 licence](LICENCE)
