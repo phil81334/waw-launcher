@@ -1,10 +1,10 @@
 # WaW Launcher
 
-**An unofficial community app. Not affiliated with Treyarch, Activision or UGX.**
-
 The original World at War Modtools Launcher workflows with a new UI. Open the editors, build mods, compile levels and run the game. Made by [phil81334](https://github.com/phil81334), using JavaScript, Rust, Vite and Tauri.
 
 It runs your installed Modtools executables with the original commands and stage order. It does not replace the compilers, sound converter or IWD archiver. Confirmed original bugs are fixed: broken options, failed builds publishing old files, unsafe map deletion and settings losing comma values.
+
+WaW Launcher is not affiliated with Treyarch, Activision or any modding community.
 
 ![WaW Launcher v0.2.0](images/waw-launcher-v0.2.0.png)
 
@@ -69,8 +69,9 @@ Use your own folder on whichever drive holds the copy. Only choose your real ins
 | --- | --- |
 | `npm run dev` | Opens the desktop app for development. |
 | `npm run dev:web` | Previews the UI in a browser. Cannot run tools or change game files. |
-| `npm run build` | Creates `release/waw-launcher.exe`. |
+| `npm run build` | Creates `release/vX.Y.Z/waw-launcher.exe`. |
 | `npm run build:web` | Builds UI files only. No EXE. |
 
-[Credits](ATTRIBUTION.md) · [GPL-3.0 licence](LICENCE)
+The version folder matches `package.json`. If that version is already archived, the build prints the location of your newly compiled EXE.
 
+[Credits](ATTRIBUTION.md) · [GPL-3.0 licence](LICENCE)
